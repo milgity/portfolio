@@ -1,10 +1,19 @@
-import Hero from "./components/Hero.jsx";
-
+import Hero from "./components//Hero/Hero.jsx";
+import About from "./components/About/About.jsx";
+import Navbar from "./components/Navbar/Navbar.jsx";
+import Skills from "./components/Skills/Skills.jsx"
+import Projects from "./components/Projects/Projects.jsx";
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-slate-900">
-      <Hero></Hero>
-    </div>
+    <div>
+    <Navbar />
+
+      <Hero />
+      <About />
+      <Skills/>
+      <Projects/>
+</div>
+   
   );
 }
 
