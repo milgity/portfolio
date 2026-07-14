@@ -17,7 +17,7 @@ function Projects() {
             description: "A personal portfolio built with React and CSS.",
             tech: ["React", "CSS"],
             github: "https://github.com/milgity/portfolio",
-            live: "https://your-portfolio.vercel.app"",
+            live: "https://https://portfolio-py0jxfnu3-milgitys-projects.vercel.app",
         },
     ];
 
